@@ -1,0 +1,4 @@
+규칙1: 같은 파일 안에 html 두개 저장
+규칙2: 만든 폴더 안에서 CMD 실행 후 py -m http.server 8000 엔터
+규칙3: - 사용자: http://localhost:8000/ansimguard_user_connected.html
+         - 관리자: http://localhost:8000/ansimguard_admin_connected.html 실행
